@@ -109,7 +109,7 @@ export async function createBooking(req: Request, res: Response): Promise<void> 
     res.status(400).json({ error: { message: "tenantPhone is required", code: "BAD_REQUEST" } });
     return;
   }
-
+//
   const db = getDb();
   const listing = await db.collection<Listing>(LISTINGS_COLLECTION).findOne({ _id: new ObjectId(body.listingId) });
 
